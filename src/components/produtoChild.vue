@@ -2,11 +2,12 @@
   import buttonChild from './buttonChild.vue';
     defineProps(['id' , 'nome' , 'preco' , 'categoria'])
     defineEmits(['corrigirpreco'])
+    import { formataPreco } from '@/utils/produtoUtils';
 </script>
 
 <template>
   <li>
-    ID: {{ id }} - {{ nome }} - R$ {{ preco }} ({{ categoria }})
+    ID: {{ id }} - {{ nome }} - R$ {{ formataPreco(preco) }} ({{ categoria }})
     <buttonChild @clique="$emit('corrigirpreco' , id)">
       Corrigir Preço
     </buttonChild>
