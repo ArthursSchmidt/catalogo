@@ -27,5 +27,12 @@ produtos.value = produtos.value.filter(p => p.categoria === 'Alimentos')
 </div>
 </template>
 <style scoped>
-
+.produto-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #ccc;
+  padding: 16px;
+  margin-bottom: 16px;
+  }
 </style>
