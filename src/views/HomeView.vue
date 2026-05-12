@@ -3,13 +3,13 @@
 </script>
 
 <template>
-<header>
-  <router-link to="/">home</router-link>
-  <router-link to="/alimentos">Alimentos</router-link>
-  <router-link to="/brinquedos">Brinquedos</router-link>
-  <router-link to="/higiene">Higiene</router-link>
-  
-</header>
+  <section>
+    <h1>Catalogo de Produtos</h1>
+
+    <p>
+      Use o menu superior para navegar
+    </p>
+  </section>
 </template>
 
 <style scoped>
