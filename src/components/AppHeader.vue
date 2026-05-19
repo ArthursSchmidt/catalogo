@@ -9,7 +9,7 @@ import { RouterLink } from 'vue-router';
       <RouterLink to="/">Home</RouterLink>
       <RouterLink to="/alimentos">Alimentos</RouterLink>
       <RouterLink to="/brinquedos">Brinquedos</RouterLink>
-      <RouterLink to="/acessórios">Acessórios</RouterLink>
+      <!-- <RouterLink to="/acessorios">Acessórios</RouterLink> -->
       <RouterLink to="/higiene">Higiene</RouterLink>
     </nav>
   </header>

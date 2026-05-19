@@ -1,5 +1,5 @@
 <script setup>
-  import buttonChild from './buttonChild.vue';
+  import buttonChild from './ButtonChild.vue';
     defineProps(['id' , 'nome' , 'preco' , 'categoria'])
     defineEmits(['corrigirpreco'])
     import { formataPreco } from '@/utils/produtoUtils';

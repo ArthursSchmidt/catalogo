@@ -1,4 +1,4 @@
-import { createRouter, createWebHashHistory } from "vue-router";
+import { createRouter, createWebHashHistory, createWebHistory } from "vue-router";
 
 import AlimentosView from "@/views/AlimentosView.vue";
 import HomeView from "@/views/HomeView.vue";
@@ -10,11 +10,11 @@ const routes = [
   { path: '/', component: HomeView},
   { path: '/alimentos', component: AlimentosView},
   { path: '/brinquedos', component: BrinquedosView},
-  { path: '/brinquedos', component: HigieneView}
+  { path: '/higiene', component: HigieneView},
 ]
 
 const router = createRouter({
-  history: createWebHashHistory(),
+  history: createWebHistory(),
   routes,
 
 })
